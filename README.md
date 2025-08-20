@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm TADI DURGA PRASAD</h1>
-<h3 align="center">I am Full Stack Python Developer</h3>
+<h3 align="center">I am Full Stack Developer — MERN — Python</h3>
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1292677/screenshots/6139167/avento.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=durgaprasad1030&label=Profile%20views&color=0e75b6&style=flat" alt="durgaprasad1030" /> </p>
 
@@ -7,19 +7,20 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently doing Intership at **CODING BRAINS**
+- 🔭 I’m currently doing Internship at **NxtWave**  
 
-- 🌱 I’m currently learning **Django, java spring FrameWork ,Python**
+- 🌱 I’m currently learning **MERN Stack,  Python**  
 
-- 👯 I’m looking working on on **Capstone Project**
+- 👯 I’m working on **Capstone and Mini Projects**  
 
-- 🤝 I’m looking for **a job in Top MNC**
+- 🤝 I’m looking for **a Full Stack Developer role in top MNCs**  
 
-- 📝 I regularly write articles on [Python , java](Python , java)
+- 📝 I regularly build projects and share learnings on [GitHub](https://github.com/Durgaprasad1030)  
 
-- 💬 Ask me about **Full stack Python**
+- 💬 Ask me about **Full Stack Development (MERN & Python)**  
 
-- 📫 How to reach me **durgaprasadtadi200@gmail.com**
+- 📫 How to reach me **tadidurgaprasad01@gmail.com**  
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
