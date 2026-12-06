@@ -1,13 +1,17 @@
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=500&color=2E9CFF&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+TADI+DURGA+PRASAD;Full+Stack+Developer;MERN+%26+Python+Expert;Problem+Solver;Tech+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=2E9CFF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+TADI+DURGA+PRASAD;Software+Engineer;Full+Stack+Developer;AI+Agent+Calling+Developer;Python+%7C+MERN+%7C+AI+Applications" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">🚀 Building Scalable Web Applications | MERN | Python | Django</h3>
+<h3 align="center">
+  Software Engineer | Full Stack Development | AI Agent Calling | Voice Automation
+</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-blue?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Code-Passionate-brightgreen?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Work-orange?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Software-Engineer-blue?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Agent%20Calling-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Voice-Automation-orange?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -16,25 +20,219 @@
 
 ---
 
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1292677/screenshots/6139167/avento.gif" />
+<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1292677/screenshots/6139167/avento.gif" />
 
 ### 💫 About Me
 
-- 🔭 **Currently:** Full Stack Developer Intern at **NxtWave**
-- 🌱 **Learning:** Advanced MERN, Django REST Framework, Cloud Computing
-- 👯 **Working On:** Capstone Projects & Real-world Applications
-- 🎯 **Goal:** Full Stack Developer at Top MNC
-- 💬 **Ask Me About:** React, Node.js, Python, Django, MongoDB
-- 📧 **Reach Me:** tadidurgaprasad01@gmail.com
-- 🌐 **Portfolio:** [tadidurgaprasad.netlify.app](https://tadidurgaprasad.netlify.app)
+- 👨‍💻 Working as a Junior Full Stack Developer at **Lakshitha Tech Solutions**.
+- 💻 Developing applications using React.js, Node.js, Express.js and Python.
+- 🔗 Working with REST API integration and backend development.
+- 🚗 Building insurance quotation and vehicle validation workflows.
+- 🤖 Developing AI-powered Agent Calling and Voice Automation systems.
+- 📞 Working on automated outbound customer calling workflows.
+- 🗣️ Building multilingual AI voice interactions in English and Telugu.
+- 🧠 Integrating LLMs, STT and TTS for intelligent conversations.
+- 🌱 Exploring AI applications, NLP and backend technologies.
+- 📧 Email: **tadidurgaprasad01@gmail.com**
+- 🌐 Portfolio: [Visit My Portfolio](https://tadidurgaprasad.netlify.app)
 
 <br clear="right"/>
 
 ---
 
+### 💼 Professional Experience
+
+**Junior Full Stack Developer | Lakshitha Tech Solutions**
+
+`December 2025 – Present`
+
+- Developed Node.js and Express.js backend modules for LMVPay insurance quotations.
+- Integrated ICICI, GoDigit, HDFC, Reliance and Shriram insurance APIs.
+- Implemented request payload builders and API response handling.
+- Worked on quotation generation and vehicle validation workflows.
+- Debugged KYC, payment-routing and API response issues.
+
+**Full Stack Trainee | NxtWave**
+
+`January 2025 – December 2025`
+
+- Developed responsive MERN stack applications.
+- Built React-based user interfaces and Node.js/Express.js backend services.
+- Practiced Git-based development and application building.
+
+---
+
+### 🚀 Featured Projects
+
+**1. AI Agent Calling & Voice Automation Platform**
+
+`Python` `FastAPI` `Plivo` `WebSockets` `LLM` `STT` `TTS`
+
+- Developed AI-powered outbound agent calling workflows.
+- Integrated Plivo telephony for automated customer calls.
+- Built multilingual voice agent conversations in English and Telugu.
+- Integrated LLM-based responses for dynamic customer interactions.
+- Implemented real-time audio streaming using WebSockets.
+- Integrated Speech-to-Text and Text-to-Speech technologies.
+- Developed automated customer engagement and lead qualification workflows.
+- Created calling flows for personal loans, home loans and insurance.
+- Implemented lead capture, callbacks and call-outcome tracking.
+
+**2. LMVPay – Insurance Quotation & API Integration**
+
+`React.js` `Node.js` `Express.js` `REST APIs`
+
+- Developed backend modules for motor insurance quotation workflows.
+- Integrated ICICI, GoDigit, HDFC, Reliance and Shriram insurer APIs.
+- Implemented vehicle validation and quotation processing.
+- Worked on API request payloads and response handling.
+- Debugged KYC and payment-routing issues.
+
+**3. AI-Based Vehicle Matching System**
+
+`Python` `PyTorch` `NLP` `Sentence Transformers`
+
+- Processed 55,000+ vehicle records.
+- Implemented text preprocessing and semantic matching.
+- Used Sentence Transformers for vehicle similarity matching.
+- Developed hierarchical matching scores.
+
+**4. Alzheimer's Disease Detection**
+
+`Python` `CNN` `Deep Learning`
+
+- Developed a CNN-based MRI image classification model.
+- Worked on image preprocessing and deep learning techniques.
+- Achieved project-reported prediction accuracy improvement from 82% to 99%.
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase" />
+</p>
+
+**AI & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,python" />
+</p>
+
+- Natural Language Processing (NLP)
+- Sentence Transformers
+- Large Language Models (LLM)
+- AI Agent Calling
+- Voice Automation
+- Speech-to-Text (STT)
+- Text-to-Speech (TTS)
+
+**Telephony & Communication**
+
+- Plivo
+- WebSockets
+- Real-time Audio Streaming
+- Automated Outbound Calling
+- Multilingual Voice Workflows
+
+**Tools & Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws" />
+</p>
+
+- REST API Integration
+- API Response Validation
+- Debugging
+- Git-based Development
+- AWS Basics
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=durgaprasad1030&show_icons=true&hide_border=true&theme=radical" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=durgaprasad1030&hide_border=true&theme=radical" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasad1030&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
+</p>
+
+---
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=durgaprasad1030&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
+---
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=durgaprasad1030&theme=react-dark&hide_border=true" alt="Contribution Graph" />
+</p>
+
+---
+
+### 🎯 Current Technical Focus
+
+```mermaid
+mindmap
+  root((Software Engineering))
+    Full Stack Development
+      React.js
+      JavaScript
+      Node.js
+      Express.js
+    AI Agent Calling
+      Outbound Calling
+      Voice Automation
+      Multilingual Agents
+      Customer Conversations
+    AI Applications
+      LLM Integration
+      NLP
+      STT and TTS
+      PyTorch
+    Backend Development
+      Python
+      FastAPI
+      WebSockets
+      REST APIs
+    Databases
+      MongoDB
+      MySQL
+      Supabase
+    Development Tools
+      Git
+      GitHub
+      Postman
+      AWS Basics
+```
+
+---
+
 ### 🔗 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/durgaprasadtadi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -51,171 +249,17 @@
 
 ---
 
-### 🛠️ Tech Stack
+### 🎓 Education
 
-<table align="center">
-  <tr>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=html" width="50" height="50" alt="HTML5"/>
-      <br/>HTML5
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=css" width="50" height="50" alt="CSS3"/>
-      <br/>CSS3
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=js" width="50" height="50" alt="JavaScript"/>
-      <br/>JavaScript
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=react" width="50" height="50" alt="React"/>
-      <br/>React
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="50" height="50" alt="Bootstrap"/>
-      <br/>Bootstrap
-    </td>
-    <td align="center" width="100">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" alt="Tailwind"/>
-      <br/>Tailwind
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python" width="50" height="50" alt="Python"/>
-      <br/>Python
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=django" width="50" height="50" alt="Django"/>
-      <br/>Django
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js"/>
-      <br/>Node.js
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=express" width="50" height="50" alt="Express"/>
-      <br/>Express
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=java" width="50" height="50" alt="Java"/>
-      <br/>Java
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=spring" width="50" height="50" alt="Spring"/>
-      <br/>Spring
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="50" height="50" alt="MongoDB"/>
-      <br/>MongoDB
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=mysql" width="50" height="50" alt="MySQL"/>
-      <br/>MySQL
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres" width="50" height="50" alt="PostgreSQL"/>
-      <br/>PostgreSQL
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=sqlite" width="50" height="50" alt="SQLite"/>
-      <br/>SQLite
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=firebase" width="50" height="50" alt="Firebase"/>
-      <br/>Firebase
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=oracle" width="50" height="50" alt="Oracle"/>
-      <br/>Oracle
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git" width="50" height="50" alt="Git"/>
-      <br/>Git
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=github" width="50" height="50" alt="GitHub"/>
-      <br/>GitHub
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=vscode" width="50" height="50" alt="VS Code"/>
-      <br/>VS Code
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=anaconda" width="50" height="50" alt="Anaconda"/>
-      <br/>Anaconda
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postman" width="50" height="50" alt="Postman"/>
-      <br/>Postman
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=linux" width="50" height="50" alt="Linux"/>
-      <br/>Linux
-    </td>
-  </tr>
-</table>
+- **MCA** – Vignan University (VFSTR), Guntur | 2024
+- **B.Sc. Statistics** – Vignan Degree & PG College, Guntur | 2022
 
 ---
 
-### 📊 GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=durgaprasad1030&show_icons=true&count_private=true&hide_border=true&theme=radical&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=durgaprasad1030&hide_border=true&theme=radical&background=0D1117" alt="GitHub Streak" width="48%" />
+  <b>Building Scalable Applications | Developing AI Voice Agents | Solving Real-World Problems</b>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasad1030&layout=compact&hide_border=true&theme=radical&bg_color=0D1117" alt="Top Languages" width="45%" />
+  ⭐ Thanks for visiting my GitHub profile! ⭐
 </p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=durgaprasad1030&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
-</p>
-
----
-
-### 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=durgaprasad1030&theme=react-dark&bg_color=0D1117&hide_border=true" alt="Activity Graph" />
-</p>
-
----
-
-### ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</p>
-
----
-
-### 🎯 Current Focus
-
-```mermaid
-mindmap
-  root((Learning Roadmap))
-    Frontend
-      React Advanced Patterns
-      Next.js
-      TypeScript
-    Backend
-      GraphQL
-      WebSockets
-      Microservices
-    Database
-      Redis Caching
-      Database Optimization
-    DevOps
-      Docker
-      Kubernetes
-      AWS/Azure
