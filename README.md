@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=durgaprasad1030&style=flat-square&color=blue" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Durgaprasad1030&style=flat-square&color=blue" alt="Profile Views" />
 </p>
 
 ---
@@ -47,7 +47,7 @@
 `December 2025 – Present`
 
 - Developed Node.js and Express.js backend modules for LMVPay insurance quotations.
-- Integrated ICICI, GoDigit, HDFC, Reliance and Shriram insurance APIs.
+- Integrated ICICI, GoDigit, HDFC, Reliance and Shriram insurer APIs.
 - Implemented request payload builders and API response handling.
 - Worked on quotation generation and vehicle validation workflows.
 - Debugged KYC, payment-routing and API response issues.
@@ -64,7 +64,7 @@
 
 ### 🚀 Featured Projects
 
-**1. AI Agent Calling & Voice Automation Platform**
+**1. AI Agent Calling & Voice Automation Platform – Dial Mithra.AI**
 
 `Python` `FastAPI` `Plivo` `WebSockets` `LLM` `STT` `TTS`
 
@@ -111,25 +111,25 @@
 
 **Frontend Development**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 **Backend Development**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" />
 </p>
 
 **Databases**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase" />
 </p>
 
 **AI & Machine Learning**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,python" />
 </p>
 
@@ -151,7 +151,7 @@
 
 **Tools & Technologies**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,aws" />
 </p>
 
@@ -166,12 +166,12 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=durgaprasad1030&show_icons=true&hide_border=true&theme=radical" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=durgaprasad1030&hide_border=true&theme=radical" alt="GitHub Streak" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Durgaprasad1030&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=Durgaprasad1030&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasad1030&layout=compact&hide_border=true&theme=radical" alt="Top Languages" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Durgaprasad1030&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -179,7 +179,7 @@
 ### 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=durgaprasad1030&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Durgaprasad1030&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -187,7 +187,7 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=durgaprasad1030&theme=react-dark&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Durgaprasad1030&theme=react-dark&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
@@ -230,6 +230,13 @@ mindmap
 
 ---
 
+### 🎓 Education
+
+- **MCA** – Vignan University (VFSTR), Guntur | 2024
+- **B.Sc. Statistics** – Vignan Degree & PG College, Guntur | 2022
+
+---
+
 ### 🔗 Connect With Me
 
 <p align="center">
@@ -246,13 +253,6 @@ mindmap
     <img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" />
   </a>
 </p>
-
----
-
-### 🎓 Education
-
-- **MCA** – Vignan University (VFSTR), Guntur | 2024
-- **B.Sc. Statistics** – Vignan Degree & PG College, Guntur | 2022
 
 ---
 
